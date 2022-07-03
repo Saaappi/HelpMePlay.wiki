@@ -5,4 +5,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 > This is accompanied by a new "reset" command (/hmp reset), which returns the option frame to its original placement.
 
 **Fixes**:
-* The Quest Rewards setting should now respect the chosen setting across all characters.
+* The Quest Rewards automation should now respect the chosen setting across all characters.
