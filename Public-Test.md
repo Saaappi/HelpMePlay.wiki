@@ -2,6 +2,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 **Additions**:
 * Added a **Soulbound** check button to the Junker tab, allowing players to toggle selling low item-level (soulbound) items.
+* Added the War Resource research table.
 
 **QoL Improvements**:
 * The option frame's position is now saved between logouts and reloads.
