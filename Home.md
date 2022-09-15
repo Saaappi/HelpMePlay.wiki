@@ -1,4 +1,6 @@
+The versioning system is changing in _Dragonflight_ to remove the lettering system. Beginning with the Chromie release cycle, HelpMePlay's releases will be tagged as 10.0.x, where X is an ever-increasing number until the next WoW patch.
 
+The table below showcases the most recent (10) releases.
 | Name          | Version Number | Release Date  |
 | ------------- | -------------  | ------------- |
 | Leeroy        | 1.0.10         | Feb 22, '22   |
