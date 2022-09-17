@@ -3,6 +3,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Additions
 1. Added support for the Transmog button when Bagnon is enabled.
 1. Added support for the Transmog button when AdiBags is enabled.
+1. Added support for the Transmog button when ArkInventory is enabled.
 
 ### Changes
 1. The **ignore** command will now require the player to supply a subcommand (npc, quest) for use. Players can now supply a quest ID to ignore (e.g. '53437' for _The MOTHERLODE!!: Raw Deal_).
