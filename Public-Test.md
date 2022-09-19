@@ -8,3 +8,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      _Players can still use the ignore command to blacklist an NPC while targeting them. It will require them, however, to supply the 'npc' subcommand. `/hmp ignore npc` while targeting the NPC they wish to ignore._
 1. Changed the size and position of the Transmog button when using the default inventory frames.
+
+### Removed
+1. Removed the Logging check button under the General tab.
+
+     _As a result, the addon will now output information with no option to disable it. I'll do an eyeball over the code over the next few releases to find any output that isn't necessary, if needed._
