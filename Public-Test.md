@@ -8,6 +8,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      _Players can still use the ignore command to blacklist an NPC while targeting them. It will require them, however, to supply the 'npc' subcommand. `/hmp ignore npc` while targeting the NPC they wish to ignore._
 1. Changed the size and position of the Transmog button when using the default inventory frames.
+1. Moved the reagent calculation to a button in the trade skill window.
+
+     _Given the logic was moved to a button, the Calculate command has been removed._
 
 ### Fixed
 1. The Transmog functionality found its roots in the world and should be far more reliable.
@@ -19,3 +22,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      _As a result, the addon will now output information with no option to disable it. I'll do an eyeball over the code over the next few releases to find any output that isn't necessary, if needed._
 1. Removed the Transmog command.
+1. Removed the Calculate command.
