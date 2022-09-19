@@ -18,3 +18,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 1. Removed the Logging check button under the General tab.
 
      _As a result, the addon will now output information with no option to disable it. I'll do an eyeball over the code over the next few releases to find any output that isn't necessary, if needed._
+1. Removed the Transmog command.
