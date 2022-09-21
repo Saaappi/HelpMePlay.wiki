@@ -16,7 +16,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 1. The Transmog functionality found its roots in the world and should be far more reliable.
 
      _Blizzard enjoyed returning no information regarding the appearance of items. I believe I've worked in a solution to that problem in this release._
-1. Profession reagent calculation should now be more reliable and self-sufficient.
+1. Profession reagent calculation should now be more reliable, self-sufficient, and should now support all production professions with appearances to collect.
 
 ### Removed
 1. Removed the Logging check button under the General tab.
