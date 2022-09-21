@@ -2,6 +2,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Additions
 1. Added support for the Transmog button when AdiBags, ArkInventory, or Bagnon is enabled.
+1. Added Collapse and Expand buttons in the trade skill UI.
 
 ### Changes
 1. The **ignore** command will now require the player to supply a subcommand (npc, quest) for use. Players can now supply a quest ID to ignore (e.g. '53437' for _The MOTHERLODE!!: Raw Deal_).
