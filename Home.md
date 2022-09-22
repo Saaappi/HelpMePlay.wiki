@@ -14,4 +14,4 @@ The table below showcases the most recent (10) releases.
 |               | 1.1.7          | 05/03/2022    |
 |               | 1.1.8          | 06/09/2022    |
 |               | 1.1.9          | 09/22/2022    |
-| Chromie       | 10.0.1         | N/A           |
+| Chromie       | 10.0.1         | -             |
