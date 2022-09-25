@@ -10,6 +10,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Ported slash command handler to Ace3.
 * Ported the options framework to the Blizzard interface via Ace3.
 
-     Options ported:
-
-     _**Enabled**: Replaces the old Disable All option_
+     _Not all options have been ported yet._
