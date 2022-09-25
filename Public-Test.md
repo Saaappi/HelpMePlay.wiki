@@ -5,3 +5,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Removed
 * The addon should no longer write to the chat window about unlearnable appearances.
+
+### Backend
+* Ported slash command handler to Ace3.
