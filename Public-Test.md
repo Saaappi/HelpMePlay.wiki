@@ -11,4 +11,5 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Ported the options framework to the Blizzard interface via Ace3.
 
      Options ported:
-     _**Enabled**: Replaces the old Disable All option_
+
+     _* **Enabled**: Replaces the old Disable All option_
