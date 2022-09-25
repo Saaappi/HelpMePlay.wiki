@@ -9,4 +9,5 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Backend
 * Ported slash command handler to Ace3.
 * Ported the options framework to the Blizzard interface.
+
      _The individual settings have NOT been ported yet._
