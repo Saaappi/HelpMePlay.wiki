@@ -1,5 +1,8 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
+### Updated
+* Ported the options to the Blizzard interface options frame.
+
 ### Fixed
 * Quest popups should once again be acknowledged automatically.
 
@@ -7,7 +10,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * The addon should no longer write to the chat window about unlearnable appearances.
 
 ### Backend
-* Ported slash command handler to Ace3.
-* Ported the options framework to the Blizzard interface via Ace3.
-
-     _Not all options have been ported yet._
+* Minor improvements to the slash command handler.
