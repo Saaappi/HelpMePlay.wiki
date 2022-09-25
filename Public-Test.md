@@ -3,6 +3,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Updated
 * Ported the options to the Blizzard interface options frame.
 
+     _This is a work in progress._
+
 ### Fixed
 * Quest popups should once again be acknowledged automatically.
 
