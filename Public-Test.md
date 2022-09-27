@@ -1,9 +1,9 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
 ### Updated
-* Ported the options to the Blizzard interface options frame.
+* Redesigned the Options menu, porting it to the Blizzard interface options frame.
 
-     _This is a work in progress._
+     _This allowed me to expand on the options available to the player._
 
 ### Fixed
 * Quest popups should once again be acknowledged automatically.
