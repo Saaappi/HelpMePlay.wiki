@@ -12,6 +12,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * The addon should no longer write to the chat window about unlearnable appearances.
 
      _There are better tools out there for this purpose. Check out [Can I Mog It?](https://www.curseforge.com/wow/addons/can-i-mog-it)._
+* Removed the Talents toggle. The addon will no longer suggest player talents at appropriate benchmarks.
 
 ### Fixed
 * Quest popups should once again be acknowledged automatically.
