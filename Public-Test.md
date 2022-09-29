@@ -1,18 +1,23 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
-### Updated
-* Redesigned the Options menu, porting it to the Blizzard interface options frame.
-
-     _This allowed me to expand on the options available to the player._
+### New
+* Redesigned the Options menu. Some options were removed (more below) and others were expanded.
 
 ### Changed
-* The addon will now automatically select quests from the boards in Boralus and Dazar'alor after the initial quest is selected based on the player's preference.
+* The addon will now automatically select remaining quests from the boards in Boralus, Dazar'alor, and Oribos.
+
+     _The player's choice, if defined, will always be selected first. If the player returns to the board later, HelpMePlay will decide from that point forward._
 
 ### Removed
 * The addon should no longer write to the chat window about unlearnable appearances.
+
+     _There are better tools out there for this purpose. Check out [Can I Mog It?](https://www.curseforge.com/wow/addons/can-i-mog-it)._
 
 ### Fixed
 * Quest popups should once again be acknowledged automatically.
 
 ### Backend
 * Minor improvements to the slash command handler.
+
+### Easter Eggs
+* The Options menu will sometimes be more festive.
