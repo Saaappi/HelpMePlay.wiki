@@ -1,6 +1,9 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
 ### New
+* Players can now select a new option, **Auto**, in the Covenants dropdown.
+
+     _This option will select your covenant based on your class and specialization._
 * Junker can now delete items without a sell price if it's on your sell list.
 
 ### Fixed
