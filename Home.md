@@ -3,8 +3,7 @@ The versioning system is changing in _Dragonflight_ to remove the lettering syst
 The table below showcases the most recent (10) releases.
 | Code Name     | Version Number | Release Date  |
 | ------------- | -------------  | ------------- |
-| Tyrande       | 1.1.3          | 03/12/2022    |
-|               | 1.1.4          | 03/21/2022    |
+| Tyrande       | 1.1.4          | 03/21/2022    |
 |               | 1.1.5          | 04/12/2022    |
 |               | 1.1.6          | 05/01/2022    |
 |               | 1.1.7          | 05/03/2022    |
@@ -13,3 +12,4 @@ The table below showcases the most recent (10) releases.
 |               | 1.1.9.1        | 09/22/2022    |
 |               | 1.1.9.2        | 09/24/2022    |
 |               | 1.1.10         | 10/03/2022    |
+|               | 1.1.11         | 10/07/2022    |
