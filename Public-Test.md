@@ -8,4 +8,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Backend
 * Backend improvements to the Dialog automation.
-* Backend improvements to the merchant automation.
+* Backend improvements to the Merchant automation.
