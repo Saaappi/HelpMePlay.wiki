@@ -8,4 +8,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Backend
 * Backend improvements to the Dialog automation.
+     _Player-submitted dialogs will **NOT** automatically convert to the new format. As such, the database holding all dialogs has been wiped._
+
 * Backend improvements to the Merchant automation.
