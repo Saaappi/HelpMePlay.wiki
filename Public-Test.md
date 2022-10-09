@@ -10,6 +10,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Fixed
 * The addon should no longer accept all 4 zone quests from Tal-Inara in Oribos.
+* Chromie's favor has been restored! The automation should once again choose the player's desired Chromie Time option.
 
 ### Backend
 * Backend improvements to the Dialog automation.
@@ -17,3 +18,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _Dialogs added by players won't automatically convert to the new format. As such, the database holding all player-submitted dialogs will be wiped upon upgrading to this release_.
 
 * Backend improvements to the Merchant automation.
+* Restored the functionality for the addon to ignore quests on its own.
