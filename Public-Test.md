@@ -3,7 +3,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### New
 * Added a button to the Soulbind frame. Clicking this button will allow HelpMePlay to assign a soulbind and its conduits.
 
-     **Author's Note**: _If the button is greyed out, then your class or specialization is unsupported._
+     **Author's Note**: _If the button is greyed out, then your class or specialization is unsupported. Support for classes will be rolled out over multiple releases._
 
 
 * Added a new option to the Quests section, allowing the player to opt in or out of The Maw.
