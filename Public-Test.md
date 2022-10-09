@@ -1,6 +1,7 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
 ### New
+* Added a button to the Soulbind frame. Clicking this button will allow HelpMePlay to assign a soulbind and its conduits.
 * Added a new option to the Quests section, allowing the player to opt in or out of The Maw.
 
 ### Fixed
