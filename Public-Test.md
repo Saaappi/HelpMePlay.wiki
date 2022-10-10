@@ -7,9 +7,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 
 * Added a new option to the Quests section, allowing the player to opt in or out of The Maw.
-* Added a new option to the Chromie Time dropdown, **Kraken Latte**. Selecting this option will cause the addon to choose Legion, then swap instantly to WOD.
-
-     **Author's Note**: _This has no bearing on the route itself. Have fun!_
 
 ### Fixed
 * The addon should no longer accept all 4 zone quests from Tal-Inara in Oribos.
