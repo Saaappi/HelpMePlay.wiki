@@ -12,6 +12,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * The addon should no longer accept all 4 zone quests from Tal-Inara in Oribos.
 * Chromie's favor has been restored! The automation should once again choose the player's desired Chromie Time option.
 * Fixed an issue that prevented the Garrison Architect and Mission table automations from working properly.
+* Fixed an issue that allowed blacklisted items to be vendored by Junker.
 
 ### Backend
 * Backend improvements to the Dialog automation.
