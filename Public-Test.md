@@ -9,10 +9,11 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added a new option to the Quests section, allowing the player to opt in or out of The Maw.
 
 ### Fixed
-* The addon should no longer accept all 4 zone quests from Tal-Inara in Oribos.
-* Chromie's favor has been restored! The automation should once again choose the player's desired Chromie Time option.
+* Fixed an issue that caused the addon to accept all 4 zone quests from Tal-Inara in Oribos.
+* Fixed an issue that caused the addon not to select the desired Chromie Time expansion.
 * Fixed an issue that prevented the Garrison Architect and Mission table automations from working properly.
 * Fixed an issue that allowed blacklisted items to be vendored by Junker.
+* Fixed an issue that caused the addon not to equip unknown items to learn their transmog.
 
 ### Backend
 * Backend improvements to the Dialog automation.
