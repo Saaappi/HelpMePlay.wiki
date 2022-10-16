@@ -8,6 +8,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 * Added a new option to the Quests section, allowing the player to opt in or out of The Maw.
 * Added a new option to the Features section, **Ready Checks**, allowing the addon to automatically reply to ready checks.
+* Added a new option to the Features section, **Flight Paths**, allowing the addon to automatically take flight paths conditionally.
+
+     **Author's Note**: _Not all flight paths will be supported. These will be added over the next couple releases._
 
 ### Fixed
 * Fixed an issue that caused the addon to accept all 4 zone quests from Tal-Inara in Oribos.
