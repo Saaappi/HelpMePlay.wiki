@@ -27,3 +27,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 * Backend improvements to the Merchant automation.
 * Restored the functionality for the addon to ignore quests on its own.
+* Updated the option and festive icons.
