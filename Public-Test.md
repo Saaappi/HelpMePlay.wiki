@@ -12,6 +12,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      **Author's Note**: _Not all flight paths will be supported. These will be added over the next couple releases._
 
+### Changed
+* Renamed the Dialog option to Gossip.
+
 ### Fixed
 * Fixed an issue that caused the addon to accept all 4 zone quests from Tal-Inara in Oribos.
 * Fixed an issue that caused the addon not to select the desired Chromie Time expansion.
