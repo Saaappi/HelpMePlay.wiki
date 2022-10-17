@@ -26,5 +26,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _Dialogs added by players won't automatically convert to the new format. As such, the database holding all player-submitted dialogs will be wiped upon upgrading to this release_.
 
 * Backend improvements to the Merchant automation.
-* Restored the functionality for the addon to ignore quests on its own.
 * Updated the option and festive icons.
