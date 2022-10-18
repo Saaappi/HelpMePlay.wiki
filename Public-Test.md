@@ -24,9 +24,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed an issue that prevented the addon from selecting a covenant on a boosted character.
 
 ### Backend
-* Backend improvements to the Dialog automation.
+* Backend improvements to the Gossip automation.
 
-     **Author's Note**: _Dialogs added by players won't automatically convert to the new format. As such, the database holding all player-submitted dialogs will be wiped upon upgrading to this release_.
+     **Author's Note**: _Gossips added by players won't automatically convert to the new format. As such, the database holding all player-submitted gossips will be wiped upon upgrading to this release_.
 
 * Backend improvements to the Merchant automation.
 * Updated the option and festive icons.
