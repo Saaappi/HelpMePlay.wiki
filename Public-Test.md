@@ -18,7 +18,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Fixed
 * Fixed an issue that caused the addon to accept all 4 zone quests from Tal-Inara in Oribos.
 * Fixed an issue that caused the addon not to select the desired Chromie Time expansion.
-* Fixed an issue that prevented the Garrison Architect and Mission table automations from working properly.
+* Fixed an issue that prevented the Garrison Architect and Mission Table automations from working properly.
 * Fixed an issue that allowed blacklisted items to be vendored by Junker.
 * Fixed an issue that caused the addon not to equip unknown items to learn their transmog.
 * Fixed an issue that prevented the addon from selecting a covenant on a boosted character.
