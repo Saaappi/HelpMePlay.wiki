@@ -22,6 +22,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed an issue that allowed blacklisted items to be vendored by Junker.
 * Fixed an issue that caused the addon not to equip unknown items to learn their transmog.
 * Fixed an issue that prevented the addon from selecting a covenant on a boosted character.
+* Fixed an issue that allowed _The MOTHERLODE!!: Raw Deal_ to be accepted.
 
 ### Backend
 * Backend improvements to the Gossip automation.
