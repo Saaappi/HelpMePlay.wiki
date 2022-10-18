@@ -29,4 +29,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _Gossips added by players won't automatically convert to the new format. As such, the database holding all player-submitted gossips will be wiped upon upgrading to this release_.
 
 * Backend improvements to the Merchant automation.
-* Updated the option and festive icons.
+* Updated icons in the Options menu.
