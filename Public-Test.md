@@ -7,9 +7,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      
      **Supported Events**:
 
-     *Brewfest*
+     * *Brewfest*
 
-     *Hallow's End*
+     * *Hallow's End*
 
-     *Love is in the Air*
+     * *Love is in the Air*
 * Added a taxi route between Stormwind and Ironforge for players between levels 10-11 and are actively on *Warlords of Draenor: The Dark Portal*.
