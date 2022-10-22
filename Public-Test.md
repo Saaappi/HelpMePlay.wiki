@@ -15,3 +15,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added a taxi route between Stormwind and Ironforge for players between levels 10-11 and are actively on *Warlords of Draenor: The Dark Portal*.
 
      **Author's Note**: _This is so players can grab the **Reinforcements for Loch Modan** breadcrumb from the king's room and take the free flight to Loch Modan._
+* Added a button to help facilitate opening items like the **Loot-Filled Pumpkin**.
