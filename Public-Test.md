@@ -5,6 +5,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Changed
 * Updated the best covenant choice for some specializations.
+* Gossip automation has been disabled temporarily while the data is transferred to Blizzard's new format. It will return soon!
 
 ### Fixed
 * Chromie Time automation now working as intended.
