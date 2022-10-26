@@ -8,3 +8,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Fixed
 * Chromie Time automation now working as intended.
+* Opening the options menu is now working as intended.
