@@ -1,4 +1,7 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
+### New
+* Added a dungeon queue button when players accept the quest to enter Darkmaul Citadel.
+
 ### Changed
 * Updated the best covenant choice for some specializations.
