@@ -5,3 +5,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Changed
 * Updated the best covenant choice for some specializations.
+
+### Fixed
+* Chromie Time automation now working as intended.
