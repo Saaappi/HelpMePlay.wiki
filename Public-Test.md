@@ -1,6 +1,6 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
-### New
+## New
 * Added a dungeon queue button when players accept the quest to enter Darkmaul Citadel.
 
 ### Chromie Time
