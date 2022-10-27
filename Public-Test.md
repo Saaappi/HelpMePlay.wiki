@@ -3,6 +3,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## New
 * Added a dungeon queue button when players accept the quest to enter Darkmaul Citadel.
 
+## Updates, Changes, and Fixes
+
 ### Chromie Time
 * Automation now working as intended.
 
