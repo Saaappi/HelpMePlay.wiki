@@ -17,6 +17,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Gossip
 * Gossip automation has been disabled temporarily while the data is transferred to Blizzard's new format. It will return soon!
 
+### Quests
+* Accepting and completing quests now working as intended when a quest giver has multiple quests to offer or complete.
+
 ### UI
 * The Transmog, Junker, and Holiday boss queue buttons are now working as intended.
 * The Transmog button will now appear if you choose to merge the bags in the default UI.
