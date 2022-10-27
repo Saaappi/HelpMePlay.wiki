@@ -3,14 +3,21 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### New
 * Added a dungeon queue button when players accept the quest to enter Darkmaul Citadel.
 
-### Changed
+### Chromie Time
+* Automation now working as intended.
+
+### Cinematics
+* Automation now working as intended.
+
+### Covenants
 * Updated the best covenant choice for some specializations.
+
+### Gossip
 * Gossip automation has been disabled temporarily while the data is transferred to Blizzard's new format. It will return soon!
 
-### Fixed
-* Chromie Time automation now working as intended.
-* Cinematics automation now working as intended.
+### UI
 * The Transmog, Junker, and Holiday boss queue buttons are now working as intended.
 * The Transmog button will now appear if you choose to merge the bags in the default UI.
 * Fixed the Junker button texture.
 * Opening the options menu is now working as intended.
+
