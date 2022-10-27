@@ -9,8 +9,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Fixed
 * Chromie Time automation now working as intended.
-* The Transmog, Junker, and Holiday boss queue buttons are now working as intended.
-* Fixed the Junker button texture.
-* The Transmog button will now appear if you choose to merge the bags in the default UI.
 * Cinematics automation now working as intended.
+* The Transmog, Junker, and Holiday boss queue buttons are now working as intended.
+* The Transmog button will now appear if you choose to merge the bags in the default UI.
+* Fixed the Junker button texture.
 * Opening the options menu is now working as intended.
