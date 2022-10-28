@@ -2,6 +2,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 * Added a dungeon queue button when players accept the quest to enter Darkmaul Citadel.
+* Added an Auto Sell option to the Junker subsystem.
 
 ## Updates, Changes, and Fixes
 
