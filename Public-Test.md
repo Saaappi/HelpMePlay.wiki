@@ -17,7 +17,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Garrisons
 * Fixed the Architect Table window remaining open once the barracks were placed.
-* Fixed the Mission Table on the Alliance side; players should no longer need to interact with the tutorial frame overlay.
+* Fixed the Mission Table on the Alliance side; players should no longer need to interact with the tutorial overlay.
 
      **Author's Note**: _Horde side doesn't seem to get the tutorial overlay._
 
