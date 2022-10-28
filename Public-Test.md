@@ -19,6 +19,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed the Architect Table window remaining open once the barracks were placed.
 * Fixed the Mission Table on the Alliance side; players should no longer need to interact with the tutorial frame overlay.
 
+     **Author's Note**: _Horde side doesn't seem to get the tutorial overlay._
+
 ### Gossip
 * Gossip automation has been disabled temporarily while the data is transferred to Blizzard's new format. It will return soon!
 
