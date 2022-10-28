@@ -3,3 +3,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## New
 
 ## Updates, Changes, and Fixes
+
+### UI
+* Moved the dungeon queue button to over top of the LFD icon (and not in the center of the screen.)
