@@ -15,6 +15,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Covenants
 * Updated the best covenant choice for some specializations.
 
+### Garrisons
+* Fixed the Architect Table window remaining open once the barracks were placed.
+
 ### Gossip
 * Gossip automation has been disabled temporarily while the data is transferred to Blizzard's new format. It will return soon!
 
