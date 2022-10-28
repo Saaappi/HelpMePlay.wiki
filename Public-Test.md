@@ -19,6 +19,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Quests
 * Accepting and completing quests now working as intended when a quest giver has multiple quests to offer or complete.
+* Fixed an issue where the quest frame could get stuck on the "Continue" page.
 
 ### UI
 * The Transmog, Junker, and Holiday boss queue buttons are now working as intended.
