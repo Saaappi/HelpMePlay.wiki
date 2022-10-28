@@ -25,4 +25,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * The Transmog button will now appear if you choose to merge the bags in the default UI.
 * Fixed the Junker button texture.
 * Opening the options menu is now working as intended.
-
+* Fixed multiple taint issues.
