@@ -8,6 +8,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## Removed
 * Removed the **New Player Experience** feature because players can toggle the tutorials off in Blizzard's settings.
 
+     **Author's Note**: _The setting is **Options > Gameplay > Interface > Display > Tutorials**_
+
 ## Updates, Changes, and Fixes
 
 ### Quests
