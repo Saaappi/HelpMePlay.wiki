@@ -3,6 +3,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## New
 * Added a new feature, **Quest Mobs**, that adds an icon to the nameplate of NPCs required for quests.
 
+     **Author's Note**: _This is a direct replacement for the now deprecated [Kib: QuestMobs](https://www.curseforge.com/wow/addons/kib-questmobs) addon.
+
 ## Removed
 * Removed the **New Player Experience** feature because players can toggle the tutorials off in Blizzard's settings.
 
