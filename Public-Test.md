@@ -2,6 +2,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 
+## Removed
+* Removed the **New Player Experience** feature because players can toggle the tutorials off in Blizzard's settings.
+
 ## Updates, Changes, and Fixes
 
 ### UI
