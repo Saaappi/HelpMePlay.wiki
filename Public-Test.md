@@ -6,6 +6,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _This is a direct replacement for the now deprecated [Kib: QuestMobs](https://www.curseforge.com/wow/addons/kib-questmobs) addon._
 * Added a new feature, **Talking Head**, that silences the Talking Head.
 * Added a taxi route from Bradensbrook, Val'sharah to Sylvan Falls, Highmountain for players between 38 and 40 and that have completed the [Lieutenant of the Tower](https://www.wowhead.com/quest=38721/lieutenant-of-the-tower) quest.
+* Added a new feature, **Equip Quest Rewards**, that will auto equip new quest rewards. _This only applies to players who've chosen **Item Level** as their quest reward option._
 
 ## Removed
 * Removed the **New Player Experience** feature because players can toggle the tutorials off in Blizzard's settings.
