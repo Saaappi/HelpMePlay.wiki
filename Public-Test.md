@@ -20,3 +20,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### UI
 * Moved the dungeon queue button to over top of the LFD icon (and not in the center of the screen.)
+
+### Water Reminder
+* The water reminder text will now show on screen opposed to in the chat frame.
