@@ -20,6 +20,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Re-enabled gossip automation on the following maps.
 
      * Ardenweald
+     * Blasted Lands
+     * Ironforge
      * Revendreth
      * Stormwind City
      * Val'sharah
