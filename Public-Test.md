@@ -16,6 +16,14 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## Updates, Changes, and Fixes
 
+### Gossip
+* Re-enabled gossip automation on the following maps.
+
+     * Ardenweald
+     * Revendreth
+     * Stormwind City
+     * Val'sharah
+
 ### Quests
 * Fixed a taint issue with item level reward automation (and made it more efficient).
 
