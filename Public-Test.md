@@ -19,6 +19,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Quests
 * Fixed a taint issue with item level reward automation (and made it more efficient).
 
+### Soulbinds
+* Added support for Fire Mage.
+
 ### UI
 * Moved the dungeon queue button to over top of the LFD icon (and not in the center of the screen.)
 
