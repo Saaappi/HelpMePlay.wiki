@@ -16,4 +16,5 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Re-enabled the gossip automation on the following maps.
 
      * BFA Footholds (Alliance)
+     * Exile's Reach (both factions)
      * Highmountain
