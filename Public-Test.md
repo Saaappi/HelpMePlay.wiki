@@ -2,6 +2,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 
+### Quest Mobs
+* Added a new icon to the list (a skull with crossbones).
+
 ## Removed
 
 ## Updates, Changes, and Fixes
