@@ -23,6 +23,11 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      * Highmountain
      * Silverpine Forest
 
+### Quest Rewards
+* Disabled auto-equip quest rewards until a future release.
+
+     **Author's Note**: _There are several kinks in this feature's armor that need to be worked out before it's ready for the public's use._
+
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
 * Fixed an issue that prevented the Transmog button from showing when ElvUI is loaded. ([#15](https://github.com/Saaappi/HelpMePlay/issues/15))
