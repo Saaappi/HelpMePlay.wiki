@@ -21,6 +21,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      * BFA Footholds (Alliance)
      * Exile's Reach (both factions)
      * Highmountain
+     * Silverpine Forest
 
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
