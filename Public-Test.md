@@ -3,7 +3,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## New
 
 ### Flight Paths
-* Added a taxi route between Brill and Forsaken High Command for players between levels 10 and 11.
+* Added a taxi route between Brill, Tirisfal Glades and Forsaken High Command, Silverpine Forest for players between levels 10 and 11.
 
 ### Quest Mobs
 * Added an icon to the list (a skull with crossbones).
