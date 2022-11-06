@@ -29,6 +29,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _There are several kinks in this feature's armor that need to be worked out before it's ready for the public's use._
 
 ### UI
+* Added a tooltip to the **Open Issue** button in the options menu.
 * Changed the holiday flavor text and added special item tooltips in the options menu.
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
 * Fixed an issue that prevented the Transmog button from showing when ElvUI is loaded. ([#15](https://github.com/Saaappi/HelpMePlay/issues/15))
