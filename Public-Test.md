@@ -9,6 +9,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## Updates, Changes, and Fixes
 
+### Dungeon Queues
+* Fixed an issue with the dungeon queue button tooltip not showing correctly.
+
 ### Flight Paths
 * Fixed an issue that prevented the addon from taking the flight path to Thunder Totem while on "The High Chieftain".
 
