@@ -21,3 +21,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
+* Fixed an issue that prevented the Transmog button from showing when ElvUI is loaded.
