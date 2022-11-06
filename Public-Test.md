@@ -24,7 +24,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      * Silverpine Forest
 
 ### Quest Rewards
-* Disabled **Equip Quest Rewards** automation until a future release.
+* Disabled **Equip Quest Rewards** automation.
 
      **Author's Note**: _There are several kinks in this feature's armor that need to be worked out before it's ready for the public's use._
 
