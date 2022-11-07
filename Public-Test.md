@@ -20,7 +20,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed an issue that prevented the addon from taking the flight path to Thunder Totem while on "The High Chieftain".
 
 ### Garrisons
-* Fixed an issue with Garrison automation that caused it not to execute.
+* Fixed an issue with Garrison automation that caused it not to plot the Barracks.
 
 ### Gossip
 * Re-enabled the gossip automation on all remaining maps for both factions.
