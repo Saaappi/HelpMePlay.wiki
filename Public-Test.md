@@ -19,13 +19,11 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Flight Paths
 * Fixed an issue that prevented the addon from taking the flight path to Thunder Totem while on "The High Chieftain".
 
-### Gossip
-* Re-enabled the gossip automation on the following maps.
+### Garrisons
+* Fixed an issue with Garrison automation that caused it not to execute.
 
-     * BFA Footholds (Alliance)
-     * Exile's Reach (both factions)
-     * Highmountain
-     * Silverpine Forest
+### Gossip
+* Re-enabled the gossip automation on all remaining maps for both factions.
 
 ### Quest Rewards
 * Disabled **Equip Quest Rewards** automation.
