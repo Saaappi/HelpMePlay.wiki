@@ -5,6 +5,12 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Flight Paths
 * Added a taxi route between Brill, Tirisfal Glades and Forsaken High Command, Silverpine Forest for players between levels 10 and 11.
 
+### Gossips
+* Added support for Nazgrim in Orgrimmar.
+
+     **Author's Note**: _Horde players can now use automation to opt in or out of The Maw._
+* Added support for the quest NPCs during The Maw introduction.
+
 ### Quest Mobs
 * Added an icon to the list (a skull with crossbones).
 
