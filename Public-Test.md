@@ -10,6 +10,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      **Author's Note**: _Horde players can now use automation to opt in or out of The Maw._
 * Added support for the quest NPCs during The Maw introduction.
+* Added support for the quest NPCs during the Demon Hunter starting experience.
 
 ### Quest Mobs
 * Added an icon to the list (a skull with crossbones).
