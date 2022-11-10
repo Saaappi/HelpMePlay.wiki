@@ -38,9 +38,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Re-enabled the gossip automation on all remaining maps for both factions.
 
 ### Quest Rewards
-* Disabled **Equip Quest Rewards** automation.
+* Item Level
 
-     **Author's Note**: _There are several kinks in this feature's armor that need to be worked out before it's ready for the public's use._
+     * Only rewards of the same category as what the player has equipped will now be considered for selection. (e.g. A crossbow would be selected over a staff for a hunter with a bow equipped)
 
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
