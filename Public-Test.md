@@ -40,7 +40,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Quest Rewards
 * Item Level
 
-     * Only rewards of the same category as what the player has equipped will now be considered for selection. (e.g. A crossbow would be selected over a staff for a hunter with a bow equipped)
+     * Only rewards of the same category as what the player has equipped will now be considered for selection. (e.g. A crossbow would be selected over a staff for a hunter with a bow equipped.)
 
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
