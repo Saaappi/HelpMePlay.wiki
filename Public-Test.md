@@ -41,6 +41,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Item Level
 
      * Only rewards of the same category as what the player has equipped will now be considered for selection. (e.g. A crossbow would be selected over a staff for a hunter with a bow equipped.)
+     * Rings and trinkets that fill an empty slot will now take precedence over other upgrades.
 
 ### UI
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
