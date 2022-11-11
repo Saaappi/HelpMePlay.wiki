@@ -47,7 +47,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed an issue with the dungeon queue button tooltip not showing correctly.
 * Fixed an issue that prevented the Transmog button from showing when ElvUI is loaded. ([#15](https://github.com/Saaappi/HelpMePlay/issues/15))
 * Tidied and resorted the keybinds.
-* The **Calculate** button for reagents will now only appear for Production professions.
+* The **Calculate** button for reagents has returned and will now only appear for Production professions.
 
 ### Zone Selection
 * Fixed an issue that caused the value of this option to reset every time the player logged into a character of the opposing faction.
