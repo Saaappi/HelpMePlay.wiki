@@ -17,9 +17,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added support for the quest NPCs during The Maw introduction.
 * Added support for the quest NPCs during the Demon Hunter starting experience.
 
-### Quest Mobs
-* Added an icon to the list (a skull with crossbones).
-
 ### UI
 * Added a tooltip to the **Open Issue** button in the options menu.
 * Changed the holiday flavor text and added special item tooltips in the options menu.
