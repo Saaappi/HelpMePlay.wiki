@@ -40,7 +40,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Re-enabled the gossip automation on all remaining maps for both factions.
 
 ### Quest Mobs
-* Players can now choose between the Default icon or choose their own icon from Wowhead.
+* Players can now choose between the Default icon or their own icon from Wowhead.
 
 ### Quest Rewards
 * Item Level
