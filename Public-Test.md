@@ -17,6 +17,10 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added support for the quest NPCs during The Maw introduction.
 * Added support for the quest NPCs during the Demon Hunter starting experience.
 
+### Quest Mobs
+* Added a position dropdown so the player can select where the icon should be drawn to the nameplate.
+* Added two sliders, one for the icon's X-Offset and the other for the Y-Offset.
+
 ### UI
 * Added a tooltip to the **Open Issue** button in the options menu.
 * Changed the holiday flavor text and added special item tooltips in the options menu.
