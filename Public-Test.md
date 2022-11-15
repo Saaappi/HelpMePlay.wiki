@@ -27,9 +27,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## Removed
 
-### Features
-* Removed the **Threads of Fate** entry automation since Blizzard removed the option from *Shadowlands*.
-
 ### UI
 * Removed the **Calculate** button from the Professions frame.
 
