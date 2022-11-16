@@ -22,6 +22,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added a position dropdown so the player can select where the icon should be drawn to the nameplate.
 * Added two sliders, one for the icon's X-Offset and the other for the Y-Offset.
 
+### Threads of Fate
+* Added support for Fatescribe Roh-Tahl for players at max level.
+
 ### UI
 * Added a tooltip to the **Open Issue** button in the options menu.
 * Changed the holiday flavor text and added special item tooltips in the options menu.
