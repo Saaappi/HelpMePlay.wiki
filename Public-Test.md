@@ -51,6 +51,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Fixed an issue that caused an error to be thrown when hovering over items.
 
      **Author's Note**: _This is in response to changes made by Blizzard for tooltips._
+* Fixed an issue after the Nov. 15th patch that caused Junker to sell only 1 item per transaction.
 
 ### Quest Mobs
 * Players can now choose between the Default icon or their own icon.
