@@ -44,7 +44,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Re-enabled the gossip automation on all remaining maps for both factions.
 
 ### Junker
-* Updated tooltip tech for 10.0.2's changes.
+* Fixed an issue that caused an error to be thrown when hovering over items.
+
+     **Author's Note**: _This is in response to changes made by Blizzard for tooltips._
 
 ### Quest Mobs
 * Players can now choose between the Default icon or their own icon from Wowhead.
