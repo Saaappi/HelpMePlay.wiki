@@ -43,6 +43,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Gossip
 * Re-enabled the gossip automation on all remaining maps for both factions.
 
+### Junker
+* Updated tooltip tech with 10.0.2's changes.
+
 ### Quest Mobs
 * Players can now choose between the Default icon or their own icon from Wowhead.
 
