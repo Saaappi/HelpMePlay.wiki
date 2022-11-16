@@ -51,7 +51,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Quest Mobs
 * Players can now choose between the Default icon or their own icon from Wowhead.
 
-     **Author's Note**: _For those of you that enjoy Dadgar, choose Custom then enter **quest_khadgar** in the text field._
+     **Author's Note**: _For those of you that enjoy Dadgar, choose Custom then enter **quest_khadgar** in the text field. You can also prefix the icon name with a **#** to use the name of an Atlas instead._
 
 ### Quest Rewards
 * Item Level
