@@ -16,6 +16,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
      **Author's Note**: _Horde players can now use automation to opt in or out of The Maw._
 * Added support for the quest NPCs during The Maw introduction.
 * Added support for the quest NPCs during the Demon Hunter starting experience.
+* Added support for the quest NPCs during the Evoker starting experience.
 
 ### Quest Mobs
 * Added a position dropdown so the player can select where the icon should be drawn to the nameplate.
