@@ -23,7 +23,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Added two sliders, one for the icon's X-Offset and the other for the Y-Offset.
 
 ### Threads of Fate
-* Added support for Fatescribe Roh-Tahl for players at max level.
+* Added support for Fatescribe Roh-Tahl for players at level 60.
 
 ### UI
 * Added a tooltip to the **Open Issue** button in the options menu.
