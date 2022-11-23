@@ -2,6 +2,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 
+### Gossips
+* Added gossips for the _Dragonflight_ introduction quests (Alliance only).
+
 ## Removed
 
 ## Updates, Changes, and Fixes
