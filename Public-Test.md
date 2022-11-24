@@ -8,3 +8,6 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## Removed
 
 ## Updates, Changes, and Fixes
+
+### Quest Mobs
+* Added an extra 10 steps to both the X and Y offsets.
