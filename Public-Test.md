@@ -14,6 +14,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Junker
 * The Junker subsystem should no longer attempt to scan tooltips when it's disabled.
+* Fixed an issue that caused the Junker subsystem to throw an error when hovering on items.
 
 ### Quest Mobs
 * Updated the min and max values of the X and Y offsets.
