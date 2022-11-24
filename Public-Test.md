@@ -12,6 +12,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Chromie Time
 * _Shadowlands_ is now an option.
 
+### Junker
+* The Junker subsystem should no longer attempt to scan tooltips when it's disabled.
+
 ### Quest Mobs
 * Updated the min and max values of the X and Y offsets.
 
