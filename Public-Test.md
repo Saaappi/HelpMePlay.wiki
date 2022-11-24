@@ -14,3 +14,5 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Quest Mobs
 * Updated the min and max values of the X and Y offsets.
+
+     **Author's Note**: _The new values are -30 and 30, respectively (up from -20 and 20)._
