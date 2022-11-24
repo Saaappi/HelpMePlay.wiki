@@ -2,7 +2,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 
-### Gossips
+### Gossip
 * Added gossips for the _Dragonflight_ introduction quests (Alliance only).
 
 ## Removed
@@ -11,6 +11,9 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Chromie Time
 * _Shadowlands_ is now an option.
+
+### Gossip
+* The player will now need to use the "Battle for Azeroth" toggle under **Quests** in the Options to either do or skip the BFA introduction experience, similar to The Maw.
 
 ### Junker
 * The Junker subsystem should no longer attempt to scan tooltips when it's disabled.
