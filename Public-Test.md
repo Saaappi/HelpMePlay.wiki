@@ -10,14 +10,14 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## Updates, Changes, and Fixes
 
 ### Chromie Time
-* _Shadowlands_ is now an option.
+* _Shadowlands_ is now an option. ([#18](https://github.com/Saaappi/HelpMePlay/issues/18))
 
 ### Gossip
 * The player will now need to use the "Battle for Azeroth" toggle under **Quests** in the Options to either do or skip the BFA introduction experience, similar to The Maw.
 
 ### Junker
 * The Junker subsystem should no longer attempt to scan tooltips when it's disabled.
-* Fixed an issue that caused the Junker subsystem to throw an error when hovering on items.
+* Fixed an issue that caused the Junker subsystem to throw an error when hovering on items. ([#24](https://github.com/Saaappi/HelpMePlay/issues/24))
 
 ### Quest Mobs
 * Updated the min and max values of the X and Y offsets.
