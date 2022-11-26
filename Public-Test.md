@@ -13,7 +13,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * _Shadowlands_ is now an option. ([#18](https://github.com/Saaappi/HelpMePlay/issues/18))
 
 ### Gossip
-* The player will now need to use the "Battle for Azeroth" toggle under **Quests** in the Options to either do or skip the BFA introduction experience, similar to The Maw.
+* The player will now need to use the "Battle for Azeroth" toggle under **Quests** in the Options to either do or skip the BFA introduction experience, similar to The Maw. ([#25](https://github.com/Saaappi/HelpMePlay/issues/25))
 
 ### Junker
 * The Junker subsystem should no longer attempt to scan tooltips when it's disabled. ([#24](https://github.com/Saaappi/HelpMePlay/issues/24))
