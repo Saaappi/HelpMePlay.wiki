@@ -27,5 +27,10 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ### Quest Rewards
 * Fixed an issue that caused the automation to halt when only Artifact Relics were rewarded.
 
+### UI
+* Fixed a UI taint issue.
+
+     **Author's Note**: _As a result of this fix, the addon will no longer automatically clear quest popups. (e.g. [The Warden's Signet](https://www.wowhead.com/quest=38711/the-wardens-signet))
+
 ### README
 * Updated the README with instructions on using custom icons for the **Quest Mobs** feature.
