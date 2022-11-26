@@ -24,5 +24,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
      **Author's Note**: _The new values are -30 and 30, respectively (up from -20 and 20)._
 
+### Quest Rewards
+* Fixed an issue that caused the automation to halt when only Artifact Relics were rewarded.
+
 ### README
 * Updated the README with instructions on using custom icons for the **Quest Mobs** feature.
