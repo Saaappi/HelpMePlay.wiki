@@ -26,6 +26,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Quest Rewards
 * Fixed an issue that caused the automation to halt when only Artifact Relics were rewarded.
+* Fixed an issue that prevented rewards from being chosen by sell price. ([#17](https://github.com/Saaappi/HelpMePlay/issues/17))
 
 ### Transmog
 * Updated a few API calls to the Container API to address deprecations since 10.0.2. ([#28](https://github.com/Saaappi/HelpMePlay/issues/28))
