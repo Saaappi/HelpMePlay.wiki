@@ -17,3 +17,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ### Transmog
 * Fixed an issue that allowed the Transmog button to linger if the player closed their inventory with the ESC key while ElvUI is enabled. ([#27](https://github.com/Saaappi/HelpMePlay/issues/27))
+* Fixed an issue that prevented the Transmog button from showing when ElvUI is enabled while its Bags option is disabled. ([#29](https://github.com/Saaappi/HelpMePlay/issues/29))
