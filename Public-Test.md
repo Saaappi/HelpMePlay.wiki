@@ -2,6 +2,11 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## New
 
+### Groups
+* Added a new feature called **Groups**, which, if enabled, allows the addon to automatically accept group invitations.
+
+     **Author's Note**: _Disabling the setting will NOT cause the addon to automatically decline group invitations._
+
 ### UI
 * Added toggles to enable/disable the Soulbind and Transmog buttons. ([#34](https://github.com/Saaappi/HelpMePlay/issues/34))
 
