@@ -16,4 +16,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 * Increased the x/y offsets to 50 and -50, respectively.
 
 ### Transmog
-* Fixed an issue that allowed the Transmog button to linger if the player closed their inventory with the ESC key with ElvUI enabled. ([#27](https://github.com/Saaappi/HelpMePlay/issues/27))
+* Fixed an issue that allowed the Transmog button to linger if the player closed their inventory with the ESC key while ElvUI is enabled. ([#27](https://github.com/Saaappi/HelpMePlay/issues/27))
