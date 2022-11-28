@@ -9,5 +9,8 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## Updates, Changes, and Fixes
 
+### Garrisons
+* The Garrison mission table UI should no longer hide automatically once the introduction mission has been started. ([#20](https://github.com/Saaappi/HelpMePlay/issues/20))
+
 ### Quest Mobs
 * Increased the x/y offsets to 50 and -50, respectively.
