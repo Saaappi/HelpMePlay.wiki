@@ -3,7 +3,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## New
 
 ### UI
-* Added toggles to enable/disable the Soulbind and Transmog buttons.
+* Added toggles to enable/disable the Soulbind and Transmog buttons. ([#34](https://github.com/Saaappi/HelpMePlay/issues/34))
 
 ## Removed
 
