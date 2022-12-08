@@ -41,3 +41,4 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 ## 28 Nov 2022
 ### Updated
 * Increased the max level for War Mode automation to 60 (up from 50).
+* Increased the addon version to 2.0.7 (up from 2.0.6).
