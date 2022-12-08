@@ -2,7 +2,7 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## 7 Dec 2022
 ### Added
-* Added more gossips from The Azure Span.
+* Gossips from The Azure Span.
 ### Updated
 * The Merchant automation is now capable of purchasing the exact quantity of a quest item from merchants.
 
