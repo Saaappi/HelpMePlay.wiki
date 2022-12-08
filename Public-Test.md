@@ -2,17 +2,41 @@ What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree
 
 ## 8 Dec 2022
 ### Added
-* Gossips from The Azure Span.
+* Gossips in The Azure Span.
 
 ## 7 Dec 2022
 ### Added
-* Gossips from The Azure Span.
+* Gossips in The Azure Span.
 ### Updated
 * The Merchant automation is now capable of purchasing the exact quantity of a quest item from merchants.
 
+## 4 Dec 2022
+### Added
+* Gossips in The Azure Span.
+
 ## 3 Dec 2022
+### Added
+* Finalized the gossips in the Ohn'ahran Plains.
 ### Fixed
 * The shorthand notation for the `ignore` command. (e.g. `/hmp ignore npc`)
+
+## 2 Dec 2022
+### Added
+* Finalized the gossips in The Waking Shores.
+* Gossips in the Ohn'ahran Plains.
+### Updated
+* The output for gossips while playing in Developer Mode to show the gossip text in the chat frame instead of the index. (The indices weren't aligning with the gossips in the UI frame.)
+
+## 1 Dec 2022
+### Added
+* Gossips in The Waking Shores.
+
+## 30 Nov 2022
+### Added
+* The `trait` command, which is used to dump talent information for the current class and spec. (Accessible only in Developer Mode.)
+* Support for auto-learning talents.
+### Removed
+* The War Resource database. (This was a QoL feature that isn't necessary.)
 
 ## 28 Nov 2022
 ### Updated
