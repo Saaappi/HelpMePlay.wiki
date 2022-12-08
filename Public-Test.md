@@ -1,5 +1,9 @@
 What's available on the [Public Test](https://github.com/Saaappi/HelpMePlay/tree/public-test) branch:
 
+## 8 Dec 2022
+### Added
+* Gossips from The Azure Span.
+
 ## 7 Dec 2022
 ### Added
 * Gossips from The Azure Span.
