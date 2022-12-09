@@ -3,6 +3,9 @@
 ## 9 Dec 2022
 ### Added
 * **Show Quest Count** option to display the number of quests out of 25 in the player's quest log.
+### Updated
+* The talent button now reads "Learn", instead of being a green up arrow from the Garrison UI.
+* Shifted the talent button's position in the talent frame.
 ### Fixed
 * Fixed a problem with the **Show Quest Count** logic that caused the number of quests to stack when a player either accepted, completed, or abandoned quests.
 
