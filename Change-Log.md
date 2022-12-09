@@ -1,5 +1,9 @@
 # 2.0.7
 
+## 9 Dec 2022
+### Added
+* **Show Quest Count** option to display the number of quests out of 25 in the player's quest log.
+
 ## 8 Dec 2022
 ### Added
 * Gossips in The Azure Span.
