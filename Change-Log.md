@@ -3,6 +3,8 @@
 ## 9 Dec 2022
 ### Added
 * **Show Quest Count** option to display the number of quests out of 25 in the player's quest log.
+### Fixed
+* Fixed a problem with the **Show Quest Count** logic that caused the number of quests to stack when a player either accepted, completed, or abandoned quests.
 
 ## 8 Dec 2022
 ### Added
