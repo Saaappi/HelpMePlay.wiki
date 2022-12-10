@@ -11,6 +11,7 @@
 * Increased the quest log cap text to 35 (up from 25).
 ### Fixed
 * Fixed a problem with the **Show Quest Count** logic that caused the number of quests to stack when a player either accepted, completed, or abandoned quests.
+* Fixed the Transmog button not learning unknown appearances. The problem was what was once harvesting an item link was now returning something else. (closes [#35](https://github.com/Saaappi/HelpMePlay/issues/35))
 
 ## 8 Dec 2022
 ### Added
