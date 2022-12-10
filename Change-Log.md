@@ -6,6 +6,7 @@
 ### Updated
 * The talent button now reads "Learn", instead of being a green up arrow from the Garrison UI.
 * Shifted the talent button's position in the talent frame.
+* Increased the quest log cap text to 35 (up from 25).
 ### Fixed
 * Fixed a problem with the **Show Quest Count** logic that caused the number of quests to stack when a player either accepted, completed, or abandoned quests.
 
