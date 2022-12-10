@@ -3,6 +3,8 @@
 ## 9 Dec 2022
 ### Added
 * **Show Quest Count** option to display the number of quests out of 25 in the player's quest log.
+* Gossips in Thaldraszus.
+* Gossips in Valdrakken.
 ### Updated
 * The talent button now reads "Learn", instead of being a green up arrow from the Garrison UI.
 * Shifted the talent button's position in the talent frame.
