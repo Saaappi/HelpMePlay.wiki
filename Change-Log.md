@@ -2,7 +2,7 @@
 
 ## 9 Dec 2022
 ### Added
-* **Show Quest Count** option to display the number of quests out of ~25~35 in the player's quest log.
+* **Show Quest Count** option to display the number of quests out of ~25~ 35 in the player's quest log.
 * Gossips in Thaldraszus.
 * Gossips in Valdrakken.
 ### Updated
