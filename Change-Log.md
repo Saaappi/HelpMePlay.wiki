@@ -1,5 +1,9 @@
 # 2.0.7
 
+## 10 Dec 2022
+### Added
+* Gossips in Valdrakken.
+
 ## 9 Dec 2022
 ### Added
 * **Show Quest Count** option to display the number of quests out of ~25~ 35 in the player's quest log.
