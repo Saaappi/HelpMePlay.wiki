@@ -1,5 +1,9 @@
 # 2.0.7
 
+## 12 Dec 2022
+### Removed
+* Removed the Shadowlands Wormhole from the Gossip automation.
+
 ## 10 Dec 2022
 ### Added
 * Gossips in Valdrakken.
