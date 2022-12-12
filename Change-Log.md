@@ -1,6 +1,9 @@
 # 2.0.7
 
 ## 12 Dec 2022
+### Updated
+* The **Battle for Azeroth** expansion intro toggle is now a faction-specific toggle. (This means the toggle will need to be checked or left unchecked on each faction.)
+* The tooltip for the **Battle for Azeroth** expansion intro toggle now reflects the new faction-specific behavior.
 ### Removed
 * Removed the Shadowlands Wormhole from the Gossip automation.
 
