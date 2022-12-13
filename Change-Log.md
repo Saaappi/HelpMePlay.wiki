@@ -1,5 +1,11 @@
 # 2.0.7
 
+## 13 Dec 2022
+### Added
+* Zone selection automation is now supported for the Dragon Isles.
+### Updated
+* The zone names for **Battle for Azeroth** and **Shadowlands** now rely on an API call for their name instead of a localized string. This will make the names recognizable on all clients.
+
 ## 12 Dec 2022
 ### Updated
 * The **Battle for Azeroth** expansion intro toggle is now a faction-specific toggle. (This means the toggle will need to be checked or left unchecked on each faction.)
