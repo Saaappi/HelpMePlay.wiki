@@ -3,6 +3,7 @@
 ## 13 Dec 2022
 ### Added
 * Zone selection automation is now supported for the Dragon Isles.
+* Missing gossips in The Waking Shores.
 ### Updated
 * The zone names for **Battle for Azeroth** and **Shadowlands** now rely on an API call for their name instead of a localized string. This will make the names recognizable on all clients.
 * The `quest.obj.complete` and `quest.obj.notComplete` gossip conditions can now support multiple quests and objectives.
