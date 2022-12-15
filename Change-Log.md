@@ -1,5 +1,12 @@
 # 2.0.7
 
+## 14 Dec 2022
+### Updated
+* Renamed the `dialog` command to `gossip`.
+     * The README now reflects this change.
+### Fixed
+* The `gossip` (previously `dialog`) command should now be able to add new gossips by their provided index. (e.g. `/hmp gossip 1` should add the first gossip in the list)
+
 ## 13 Dec 2022
 ### Added
 * Zone selection automation is now supported for the Dragon Isles.
