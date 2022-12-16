@@ -10,6 +10,7 @@
 * The gossip automation should now work in The Black Empire during the quest chain in Thaldraszus.
 ### Removed
 * The Cyphers of the First Ones automation has been decommissioned.
+* The Bridled Shadehounds in The Maw are no longer supported under the Vehicle automation.
 
 ## 14 Dec 2022
 ### Updated
