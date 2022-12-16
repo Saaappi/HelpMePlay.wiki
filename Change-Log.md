@@ -3,12 +3,15 @@
 ## 16 Dec 2022
 ### Added
 * Players can now enable a button in the Dragonriding interface to use to learn all possible traits for their Dragonriding skill.
+### Updated
+* A talent point check now exists on the Learn button in the talent UI. Nothing should happen if the player doesn't have any unspent talent points.
+### Removed
+* The Covenants/Soulbinds table and all corresponding automation.
 
 ## 15 Dec 2022
-### Added
-* A level check to the AddQuestWatch call made on QUEST_ACCEPTED.
 ### Updated
 * The MAX_PLAYER_LEVEL constant is now 70 (up from 60).
+* A level check to the AddQuestWatch call made on QUEST_ACCEPTED.
 * Merged several smaller table files into one called `MainDB`.
 ### Fixed
 * The gossip automation should now work in The Black Empire during the quest chain in Thaldraszus.
