@@ -7,6 +7,8 @@
 * The MAX_PLAYER_LEVEL constant is now 70 (up from 60).
 ### Fixed
 * The gossip automation should now work in The Black Empire during the quest chain in Thaldraszus.
+### Removed
+* The Cyphers of the First Ones automation has been decommissioned.
 
 ## 14 Dec 2022
 ### Updated
