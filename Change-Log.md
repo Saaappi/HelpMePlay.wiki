@@ -11,6 +11,7 @@
 ### Removed
 * The Cyphers of the First Ones automation has been decommissioned.
 * The Bridled Shadehounds in The Maw are no longer supported under the Vehicle automation.
+* The `IconDB` table file since its tables weren't in use.
 
 ## 14 Dec 2022
 ### Updated
