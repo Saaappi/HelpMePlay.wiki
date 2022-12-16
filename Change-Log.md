@@ -1,6 +1,10 @@
 # 2.0.7
 
 ## 15 Dec 2022
+### Added
+* A level check to the AddQuestWatch call made on QUEST_ACCEPTED.
+### Updated
+* The MAX_PLAYER_LEVEL constant is now 70 (up from 60).
 ### Fixed
 * The gossip automation should now work in The Black Empire during the quest chain in Thaldraszus.
 
