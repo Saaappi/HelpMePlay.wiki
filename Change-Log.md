@@ -6,6 +6,7 @@
 ### Updated
 * A talent point check now exists on the Learn button in the talent UI. Nothing should happen if the player doesn't have any unspent talent points.
 * The `traits` command will now create an editbox with the node ID, entry ID, and spell's name in numerical order (by node ID).
+* The Dragonriding "Learn" button now pushes a popup for confirmation before taking action.
 ### Removed
 * The Covenants/Soulbinds table and all corresponding automation.
 
