@@ -1,5 +1,9 @@
 # 2.0.7
 
+## 15 Dec 2022
+### Fixed
+* The gossip automation should now work in The Black Empire during the quest chain in Thaldraszus.
+
 ## 14 Dec 2022
 ### Updated
 * Renamed the `dialog` command to `gossip`.
