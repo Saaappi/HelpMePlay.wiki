@@ -1,5 +1,9 @@
 # 2.0.7
 
+## 16 Dec 2022
+### Added
+* Players can now enable a button in the Dragonriding interface to use to learn all possible traits for their Dragonriding skill.
+
 ## 15 Dec 2022
 ### Added
 * A level check to the AddQuestWatch call made on QUEST_ACCEPTED.
