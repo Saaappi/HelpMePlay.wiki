@@ -3,6 +3,7 @@
 ## 17 Dec 2022
 ### Added
 * Table file for Druid talents.
+     * Restoration leveling build
 ### Updated
 * The `traits` command now outputs player talent information in both alphabetical order and Lua tabular format.
 
