@@ -3,6 +3,7 @@
 ## 17 Dec 2022
 ### Added
 * Table file for Druid talents.
+     * **Balance** implemented.
      * **Restoration** implemented.
 ### Updated
 * The `traits` command now outputs player talent information in both alphabetical order and Lua tabular format.
