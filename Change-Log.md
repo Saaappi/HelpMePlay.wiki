@@ -1,5 +1,11 @@
 # 2.0.7
 
+## 17 Dec 2022
+### Added
+* Table file for Druid talents.
+### Updated
+* The `traits` command now outputs player talent information in both alphabetical order and Lua tabular format.
+
 ## 16 Dec 2022
 ### Added
 * Players can now enable a button in the Dragonriding interface to use to learn all possible traits for their Dragonriding skill.
