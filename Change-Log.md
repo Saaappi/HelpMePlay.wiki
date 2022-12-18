@@ -10,6 +10,7 @@
 * Table file for Paladin talents.
      * **Holy** implemented.
      * **Protection** implemented.
+     * **Retribution** implemented.
 ### Updated
 * The `traits` command now outputs player talent information in both alphabetical order and Lua tabular format.
 
