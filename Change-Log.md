@@ -4,6 +4,7 @@
 ### Added
 * Table file for Demon Hunter talents.
      * **Havoc** implemented.
+     * **Vengeance** implemented.
 * Table file for Druid talents.
      * **Balance** implemented.
      * **Feral** implemented.
