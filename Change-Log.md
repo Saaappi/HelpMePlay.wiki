@@ -2,6 +2,8 @@
 
 ## 17 Dec 2022
 ### Added
+* Table file for Demon Hunter talents.
+     * **Havoc** implemented.
 * Table file for Druid talents.
      * **Balance** implemented.
      * **Feral** implemented.
