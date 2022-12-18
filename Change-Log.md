@@ -4,6 +4,7 @@
 ### Added
 * Table file for Druid talents.
      * **Balance** implemented.
+     * **Feral** implemented.
      * **Restoration** implemented.
 ### Updated
 * The `traits` command now outputs player talent information in both alphabetical order and Lua tabular format.
