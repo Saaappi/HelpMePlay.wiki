@@ -1,5 +1,14 @@
 # 2.0.7
 
+## 18 Dec 2022
+### Added
+* Table file for Death Knight talents.
+* Table file for Evoker talents.
+* Table file for Hunter talents.
+* Table file for Mage talents.
+* Table file for Monk talents.
+* Table file for Rogue talents.
+
 ## 17 Dec 2022
 ### Added
 * Table file for Demon Hunter talents.
