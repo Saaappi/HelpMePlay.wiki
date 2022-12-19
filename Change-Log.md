@@ -7,6 +7,8 @@
      * **Frost** implemented.
      * **Unholy** implemented.
 * Table file for Evoker talents.
+     * **Devastation** implemented.
+     * **Preservation** implemented.
 * Table file for Hunter talents.
 * Table file for Mage talents.
 * Table file for Monk talents.
