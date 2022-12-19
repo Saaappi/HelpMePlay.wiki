@@ -18,6 +18,7 @@
      * **Fire** implemented.
      * **Frost** implemented.
 * Table file for Monk talents.
+     * **Brewmaster** implemented.
 * Table file for Rogue talents.
 ### Removed
 * The festive text was pulled from the options menu. It didn't feel like it fit in with the theme of the addon.
