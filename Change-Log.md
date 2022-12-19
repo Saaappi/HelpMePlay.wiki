@@ -14,6 +14,8 @@
      * **Marksmanship** implemented.
      * **Survival** implemented.
 * Table file for Mage talents.
+     * **Arcane** implemented.
+     * **Fire** implemented.
 * Table file for Monk talents.
 * Table file for Rogue talents.
 ### Removed
