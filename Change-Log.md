@@ -11,6 +11,8 @@
 * Table file for Mage talents.
 * Table file for Monk talents.
 * Table file for Rogue talents.
+### Removed
+* The festive text was pulled from the options menu. It didn't feel like it fit in with the theme of the addon.
 
 ## 17 Dec 2022
 ### Added
