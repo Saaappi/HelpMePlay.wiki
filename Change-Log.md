@@ -1,6 +1,7 @@
 # 2.0.7
 
 ## 19 Dec 2022
+### Added
 * Implemented **Mistweaver Monk** talents.
 * Implemented **Windwalker Monk** talents.
 * Implemented **Assassination Rogue** talents.
