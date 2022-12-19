@@ -3,6 +3,9 @@
 ## 18 Dec 2022
 ### Added
 * Table file for Death Knight talents.
+     * **Blood** implemented.
+     * **Frost** implemented.
+     * **Unholy** implemented.
 * Table file for Evoker talents.
 * Table file for Hunter talents.
 * Table file for Mage talents.
