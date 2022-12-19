@@ -5,6 +5,7 @@
 * Implemented **Mistweaver Monk** talents.
 * Implemented **Windwalker Monk** talents.
 * Implemented **Assassination Rogue** talents.
+* Implemented **Outlaw Rogue** talents.
 
 ## 18 Dec 2022
 ### Added
