@@ -10,6 +10,9 @@
      * **Devastation** implemented.
      * **Preservation** implemented.
 * Table file for Hunter talents.
+     * **Beast Mastery** implemented.
+     * **Marksmanship** implemented.
+     * **Survival** implemented.
 * Table file for Mage talents.
 * Table file for Monk talents.
 * Table file for Rogue talents.
