@@ -16,6 +16,7 @@
 * Table file for Mage talents.
      * **Arcane** implemented.
      * **Fire** implemented.
+     * **Frost** implemented.
 * Table file for Monk talents.
 * Table file for Rogue talents.
 ### Removed
