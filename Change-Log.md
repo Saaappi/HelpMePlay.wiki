@@ -1,5 +1,10 @@
 # 2.0.7
 
+## 19 Dec 2022
+* Implemented **Mistweaver Monk** talents.
+* Implemented **Windwalker Monk** talents.
+* Implemented **Assassination Rogue** talents.
+
 ## 18 Dec 2022
 ### Added
 * Table file for Death Knight talents.
