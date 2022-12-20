@@ -12,6 +12,7 @@
      * **Holy** implemented.
      * **Shadow** implemented.
 * Table file for Shaman talents.
+     * **Elemental** implemented.
 * Table file for Warlock talents.
 
 ## 18 Dec 2022
