@@ -18,6 +18,7 @@
 * Table file for Warlock talents.
      * **Affliction** implemented.
      * **Demonology** implemented.
+     * **Destruction** implemented.
 
 ## 18 Dec 2022
 ### Added
