@@ -14,6 +14,7 @@
 * Table file for Shaman talents.
      * **Elemental** implemented.
      * **Enhancement** implemented.
+     * **Restoration** implemented.
 * Table file for Warlock talents.
 
 ## 18 Dec 2022
