@@ -16,6 +16,7 @@
      * **Enhancement** implemented.
      * **Restoration** implemented.
 * Table file for Warlock talents.
+     * **Affliction** implemented.
 
 ## 18 Dec 2022
 ### Added
