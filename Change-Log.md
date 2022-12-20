@@ -6,6 +6,10 @@
 * Implemented **Windwalker Monk** talents.
 * Implemented **Assassination Rogue** talents.
 * Implemented **Outlaw Rogue** talents.
+* Implemented **Subtlety Rogue** talents.
+* Table file for Priest talents.
+* Table file for Shaman talents.
+* Table file for Warlock talents.
 
 ## 18 Dec 2022
 ### Added
