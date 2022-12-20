@@ -8,6 +8,9 @@
 * Implemented **Outlaw Rogue** talents.
 * Implemented **Subtlety Rogue** talents.
 * Table file for Priest talents.
+     * **Discipline** implemented.
+     * **Holy** implemented.
+     * **Shadow** implemented.
 * Table file for Shaman talents.
 * Table file for Warlock talents.
 
