@@ -2,4 +2,4 @@
 
 ## 20 Dec 2022
 ### Fixed
-* The player should no longer be stuck in a gossip loop with Noriko the All-Remembering during the `For The Love of Others` quest in The Azure Span.
+* The player should no longer be stuck in a gossip loop with Noriko the All-Remembering during (or after) the `For The Love of Others` quest in The Azure Span.
