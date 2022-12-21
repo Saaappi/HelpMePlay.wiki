@@ -3,3 +3,4 @@
 ## 20 Dec 2022
 ### Fixed
 * The player should no longer be stuck in a gossip loop with Noriko the All-Remembering during (or after) the [_For The Love of Others_](https://www.wowhead.com/quest=66503) quest in The Azure Span. (_reported by Kraken Latte in Discord_)
+* The merchant automation should more reliably purchase all 7 Frigidfish for the [_Can We Keep It?_](https://www.wowhead.com/quest=66223/) quest.
