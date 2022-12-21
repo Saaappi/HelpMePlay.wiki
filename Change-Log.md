@@ -2,7 +2,7 @@
 
 ## 21 Dec 2022
 ### Fixed
-* Players should now qualify for the full item level quest reward automation. (This includes the auto-equip functionality.)
+* Players below level 70 should now qualify for the full item level quest reward automation. (This includes the auto-equip functionality.)
 
 ## 20 Dec 2022
 ### Fixed
