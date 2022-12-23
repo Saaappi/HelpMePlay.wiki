@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 23 Dec 2022
+### Fixed
+* Iyali's gossips should now be handled properly.
+
 ## 22 Dec 2022
 ### Updated
 * The options menu has been reorganized. (closes [#37](https://github.com/Saaappi/HelpMePlay/issues/37))
