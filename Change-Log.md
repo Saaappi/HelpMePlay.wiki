@@ -3,6 +3,7 @@
 ## 22 Dec 2022
 ### Updated
 * The options menu has been reorganized. (closes [#37](https://github.com/Saaappi/HelpMePlay/issues/37))
+* The **Show Quest Count** feature is no longer accessible while Kaliel's Tracker is enabled. (closes [#42](https://github.com/Saaappi/HelpMePlay/issues/42))
 
 ## 21 Dec 2022
 ### Added
