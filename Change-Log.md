@@ -4,7 +4,7 @@
 ### Updated
 * The options menu has been reorganized. (closes [#37](https://github.com/Saaappi/HelpMePlay/issues/37))
 * The **Show Quest Count** feature is no longer accessible while Kaliel's Tracker is enabled. (closes [#42](https://github.com/Saaappi/HelpMePlay/issues/42))
-     * This author is overriding the default frame name of the World Map. Bad bad bad.
+     * _This author is overriding the default frame name of the World Map. Bad bad bad._
 
 ## 21 Dec 2022
 ### Added
