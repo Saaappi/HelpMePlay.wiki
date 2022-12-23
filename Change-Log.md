@@ -5,7 +5,6 @@
 * The options menu has been reorganized. (closes [#37](https://github.com/Saaappi/HelpMePlay/issues/37))
 * The **Show Quest Count** feature is no longer accessible while Kaliel's Tracker is enabled. (closes [#42](https://github.com/Saaappi/HelpMePlay/issues/42))
      * _This author is overriding the default frame name of the World Map. Bad bad bad._
-* Heirloom quality is now ignored for quest reward upgrades if the player is over level 59.
 ### Fixed
 * Subtlety Rogue should now be able to use the talent automation without error.
 
