@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 22 Dec 2022
+### Updated
+* The options menu has been reorganized.
+
 ## 21 Dec 2022
 ### Added
 * When targeting players, there's a 50% chance you'll wave at them!
