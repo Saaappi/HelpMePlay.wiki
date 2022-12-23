@@ -5,6 +5,7 @@
 * The options menu has been reorganized. (closes [#37](https://github.com/Saaappi/HelpMePlay/issues/37))
 * The **Show Quest Count** feature is no longer accessible while Kaliel's Tracker is enabled. (closes [#42](https://github.com/Saaappi/HelpMePlay/issues/42))
      * _This author is overriding the default frame name of the World Map. Bad bad bad._
+### Removed
 * Item quality is no longer taken into consideration for quest reward upgrades.
      * _This shouldn't be a problem for heirlooms since upgraded heirlooms should always be ahead of quest reward item level._
 ### Fixed
