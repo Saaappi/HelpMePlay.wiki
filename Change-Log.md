@@ -1,9 +1,5 @@
 # 2.0.8
 
-## 25 Dec 2022
-### Added
-* The addon will now inform the player when they're running an unsupported version. (This notice isn't intrusive.)
-
 ## 23 Dec 2022
 ### Fixed
 * Iyali's gossips should now be handled properly.
