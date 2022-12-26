@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 26 Dec 2022
+### Updated
+* Players will no longer listen to Veritistrasz's story, and will instead opt to tell him he's busy.
+
 ## 23 Dec 2022
 ### Fixed
 * Iyali's gossips should now be handled properly.
