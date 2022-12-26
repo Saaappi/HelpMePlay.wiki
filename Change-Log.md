@@ -7,6 +7,7 @@
 * Setting a custom icon for quest mobs should now work as intended.
      * _**Author's Note**: This isn't broke in 2.0.7, but it's broke on a current iteration of the public-test branch that's in the testosphere._
 * The **Show Quest Count** feature should no longer cause an error when it's disabled.
+* Chromie in The Black Empire (during the Thaldraszus campaign) gossip should now be selected automatically.
 
 ## 23 Dec 2022
 ### Fixed
