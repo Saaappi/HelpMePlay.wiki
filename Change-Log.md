@@ -2,7 +2,9 @@
 
 ## 26 Dec 2022
 ### Updated
-* Players will no longer listen to Veritistrasz's story, and will instead opt to tell him he's busy.
+* Players will no longer listen to Veritistrasz's story and will instead opt to tell him he's busy.
+### Fixed
+* Setting a custom icon for quest mobs should now work as intended.
 
 ## 23 Dec 2022
 ### Fixed
