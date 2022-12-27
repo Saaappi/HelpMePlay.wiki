@@ -3,6 +3,7 @@
 ## 27 Dec 2022
 ### Updated
 * Quest rewards taken when **Item Level** is the selected choice are now added to Junker automatically if Junker is enabled.
+     * _**Author's Note**: This also applies when **Sell Price** is the selected option. This will conserve a small amount of disk space and reduce the overall size of the saved variables file when the player has opted out of the Junker subsystem._
 ### Fixed
 * "Lateral upgrades", or items of the same item level the player has equipped, should no longer be auto equipped when chosen as a quest reward.
 * Corrected an issue that caused the addon to misidentify items, classifying them as incorrect inventory types.
