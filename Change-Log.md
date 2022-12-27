@@ -1,6 +1,8 @@
 # 2.0.8
 
 ## 27 Dec 2022
+### Updated
+* Quest rewards taken when **Item Level** is the selected choice are now added to Junker automatically if Junker is enabled.
 ### Fixed
 * "Lateral upgrades", or items of the same item level the player has equipped, should no longer be auto equipped when chosen as a quest reward.
 
