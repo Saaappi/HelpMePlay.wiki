@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 27 Dec 2022
+### Fixed
+* "Lateral upgrades", or items of the same item level the player has equipped, should no longer be auto equipped when chosen as a quest reward.
+
 ## 26 Dec 2022
 ### Updated
 * Players will no longer listen to Veritistrasz's story and will instead opt to tell him he's busy.
