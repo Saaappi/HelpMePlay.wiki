@@ -6,7 +6,7 @@
 ### Fixed
 * "Lateral upgrades", or items of the same item level the player has equipped, should no longer be auto equipped when chosen as a quest reward.
 * Corrected an issue that caused the addon to misidentify items, classifying them as incorrect inventory types.
-     _* **Author's Note**: For example, a staff would be interpreted as a bow. This caused the addon to select a staff in place of a bow for hunters._
+     * _**Author's Note**: For example, a staff would be interpreted as a bow. This caused the addon to select a staff in place of a bow for hunters._
 
 ## 26 Dec 2022
 ### Updated
