@@ -2,7 +2,7 @@
 
 ## 28 Dec 2022
 ### Fixed
-* When Junker is initialized, it should now use HelpMePlayDB instead of HelpMePlayOptionsDB (the legacy options table.)
+* When Junker is initialized, it should now use HelpMePlayDB instead of HelpMePlayOptionsDB (the legacy options table.) (closes [#45](https://github.com/Saaappi/HelpMePlay/issues/45))
 
 ## 27 Dec 2022
 ### Updated
