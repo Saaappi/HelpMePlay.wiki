@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 28 Dec 2022
+### Fixed
+* When Junker is initialized, it should now use HelpMePlayDB instead of HelpMePlayOptionsDB (the legacy options table.)
+
 ## 27 Dec 2022
 ### Updated
 * Quest rewards taken when **Item Level** is the selected choice are now added to Junker automatically if Junker is enabled.
