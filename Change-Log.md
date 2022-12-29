@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 29 Dec 2022
+### Fixed
+* Heirloom items are no longer replaced if the player is lower than level 60.
+
 ## 28 Dec 2022
 ### Fixed
 * When Junker is initialized, it should now use HelpMePlayDB instead of HelpMePlayOptionsDB (the legacy options table.) (closes [#45](https://github.com/Saaappi/HelpMePlay/issues/45))
