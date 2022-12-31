@@ -1,6 +1,8 @@
 # 2.0.8
 
 ## 30 Dec 2022
+### Added
+* New gossip to Bathoras in The Waking Shores, should the player decide to sprint ahead of the two orc NPCs.
 ### Fixed
 * Both ring, trinket, and weapon slots should be considered when deciding where to equip an item.
 * Weapon quest rewards should now be chosen correctly.
