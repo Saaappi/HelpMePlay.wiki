@@ -3,6 +3,7 @@
 ## 30 Dec 2022
 ### Fixed
 * Both ring, trinket, and weapon slots should be considered when deciding where to equip an item.
+* Weapon quest rewards should now be chosen correctly.
 
 ## 29 Dec 2022
 ### Fixed
