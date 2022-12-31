@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 30 Dec 2022
+### Fixed
+* Both ring, trinket, and weapon slots should be considered when deciding where to equip an item.
+
 ## 29 Dec 2022
 ### Fixed
 * Heirloom items are no longer replaced if the player is lower than level 60.
