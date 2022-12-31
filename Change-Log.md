@@ -3,6 +3,7 @@
 ## 30 Dec 2022
 ### Added
 * New gossip to Bathoras in The Waking Shores, should the player decide to sprint ahead of the two orc NPCs.
+* Lithragosa, in The Waking Shores, to the gossip automation. Automation will only be processed while the player is on the _[Dragon Glyphs and You](https://www.wowhead.com/quest=68798/)_ quest.
 ### Fixed
 * Both ring, trinket, and weapon slots should be considered when deciding where to equip an item.
 * Weapon quest rewards should now be chosen correctly.
