@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 5 Jan 2023
+### Added
+* Added a popup to each of the toggles for the UI buttons (e.g. Transmog) that offer to reload the UI for the player.
+
 ## 30 Dec 2022
 ### Added
 * New gossip to Bathoras in The Waking Shores, should the player decide to sprint ahead of the two orc NPCs.
