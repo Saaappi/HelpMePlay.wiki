@@ -1,5 +1,12 @@
 # 2.0.8
 
+## 7 Jan 2023
+### Updated
+* Player talent automation should now print the talents learned without spamming the player's chat box.
+     * _Added the talent icon to the output._
+### Fixed
+* Quest reward automation, both selection and equip, should now be functioning as intended.
+
 ## 5 Jan 2023
 ### Added
 * Added a popup to each of the toggles for the UI buttons (e.g. Transmog) that offer to reload the UI for the player.
