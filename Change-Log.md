@@ -3,7 +3,7 @@
 ## 7 Jan 2023
 ### Added
 * Added the ability for the addon to equip loot from enemies.
-     * _**Author's Note**: Players can choose whether or not to ignore the soulbind check or not._
+     * _**Author's Note**: Players can choose whether or not to ignore the soulbind check._
 ### Updated
 * Player talent automation should now print the talents learned without spamming the player's chat box.
      * _Added the talent icon to the output._
