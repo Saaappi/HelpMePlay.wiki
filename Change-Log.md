@@ -13,7 +13,7 @@
 * Added a popup to each of the toggles for the UI buttons (e.g. Transmog) that offer to reload the UI for the player.
 ### Fixed
 * Fixed a taint issue with the player talent system that would cause action buttons to break in combat.
-* Fixed Anima Power automation since it was outdated by API changes.
+* Fixed Anima Power automation since it was outdated by API changes. (closes [#48](https://github.com/Saaappi/HelpMePlay/issues/48))
 
 ## 30 Dec 2022
 ### Added
