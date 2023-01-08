@@ -6,7 +6,7 @@
      * _Added the talent icon to the output._
 ### Fixed
 * Quest reward automation, both selection and equip, should now be functioning as intended.
-* Fixed an issue with the Player Choice automation tripping an error in the Path of Ascension.
+* Fixed an issue with the Player Choice automation tripping an error in the Path of Ascension. (closes [#53](https://github.com/Saaappi/HelpMePlay/issues/53))
 
 ## 5 Jan 2023
 ### Added
