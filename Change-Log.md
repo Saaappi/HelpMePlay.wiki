@@ -1,5 +1,9 @@
 # 2.0.8
 
+## 8 Jan 2023
+### Updated
+* Migrated the talent system automation logic (Box of Many Things/Titanic Research) to a button next to the frame. (closes [#54](https://github.com/Saaappi/HelpMePlay/issues/54))
+     * _**Author's Note**: This change is to match the way Dragonriding automation functions currently._
 ## 7 Jan 2023
 ### Added
 * Added the ability for the addon to equip loot from enemies.
