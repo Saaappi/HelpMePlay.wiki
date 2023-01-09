@@ -5,7 +5,7 @@
 * Migrated the talent system automation logic (Box of Many Things/Titanic Research) to a button next to the frame. (closes [#54](https://github.com/Saaappi/HelpMePlay/issues/54))
      * _**Author's Note**: This change is to match the way Dragonriding automation functions currently._
 * The item check for equipping quest rewards over heirlooms now considers the effective item level.
-     * _**Author's Note**: Rather than ignore slots simply because an heirloom is in the slot, the system is now more intelligent, and will replace heirloom items the player has outgrown._
+     * _**Author's Note**: Rather than ignore slots simply because an heirloom is in the slot, the system is now more intelligent, and will replace heirloom items the player has outgrown. This logic is now also considered when selecting a reward. In other words, if a quest reward is in an heirloom slot it will now be considered if the player has outgrown the effective item level._
 ### Fixed
 * Corrected the option referenced when determining whether to execute the Titanic Research automation.
 
