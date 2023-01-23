@@ -4,6 +4,8 @@
 ### Added
 * Added support for the [Stocking Up on Supplies](https://www.wowhead.com/quest=59950/stocking-up-on-supplies) quest on Exile's Reach.
      * _**Author's Note**: HelpMePlay will now buy and sell Tough Jerky from the merchant._
+### Removed
+* Removed the timer from selecting the preferred Chromie Time option.
 ### Fixed
 * Fixed a buffer overflow error when attempting to equip a quest reward while the player is in combat.
 ## 22 Jan 2023
