@@ -4,6 +4,7 @@
 ### Updated
 * Updated the position of the Learn talent button in the UI since Blizzard added a transparency slider.
 * Updated the visibility of the talent options to be hidden when playing an unsupported specialization.
+     * The Learn talent button will do nothing when selected in an unsupported specialization.
 * Updated Balance Druid leveling talents for Patch 10.0.5.
 * Updated Protection Warrior leveling talents for Patch 10.0.5.
 ### Removed
