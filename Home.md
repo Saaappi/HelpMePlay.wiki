@@ -1,7 +1,6 @@
 The table below showcases the most recent (10) releases.
 | Code Name     | Version Number | Release Date  |
 | ------------- | -------------  | ------------- |
-| Tyrande       | 1.1.13         | 10/21/2022    |
 | Chromie       | 2.0.0          | 10/25/2022    |
 |               | 2.0.1          | 10/28/2022    |
 |               | 2.0.2          | 11/01/2022    |
@@ -11,3 +10,4 @@ The table below showcases the most recent (10) releases.
 |               | 2.0.6          | 11/28/2022    |
 |               | 2.0.7          | 12/20/2022    |
 |               | 2.0.8          | 01/20/2023    |
+|               | 2.0.9          | 01/25/2023    |
