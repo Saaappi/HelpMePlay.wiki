@@ -7,6 +7,7 @@
      * _**Author's Note**: The Learn talent button will do nothing when selected in an unsupported specialization._
 * Updated Balance Druid leveling talents for Patch 10.0.5.
 * Updated Feral Druid leveling talents for Patch 10.0.5.
+* Updated Guardian Druid leveling talents for Patch 10.0.5.
 * Updated Protection Warrior leveling talents for Patch 10.0.5.
 ### Removed
 * Removed talent support for all healer specializations.
