@@ -1,5 +1,9 @@
 # 2.0.10
 
+## 27 Jan 2023
+### Updated
+* Updated Windwalker Monk leveling talents for Patch 10.0.5.
+
 ## 26 Jan 2023
 ### Added
 * HelpMePlay will now automatically dismount the player when targeting Kee-La on Exile's Reach.
