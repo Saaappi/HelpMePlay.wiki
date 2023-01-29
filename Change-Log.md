@@ -1,5 +1,10 @@
 # 2.0.10
 
+## 29 Jan 2023
+### Updated
+* Weapon quest rewards are no longer chosen automatically.
+     * _If the player wants to swap from Single-Minded Fury to Titan's Grip as a Fury Warrior, that wouldn't be possible given the nature of the existing automation. Rather than redesign the system from the ground up, I've decided to leave weapon decisions in the hands of the player. All other rewards will be handled normally._
+
 ## 28 Jan 2023
 ### Added
 * Re-added talent support for healer specializations.
