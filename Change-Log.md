@@ -5,7 +5,7 @@
 * Re-added talent support for healer specializations.
 ### Updated
 * Massive overhaul to the player talent system such that export strings from third-party sites (e.g. Wowhead) can now be parsed directly.
-     * _This will drastically reduce the amount of time it takes for me to keep these talent trees updated after a patch release._
+     * _This drastically reduces the amount of time it takes for me to keep these talent trees updated after a patch release._
 * Updated remaining class leveling talents for Patch 10.0.5.
 
 ## 27 Jan 2023
