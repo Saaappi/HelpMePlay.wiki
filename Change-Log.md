@@ -4,6 +4,7 @@
 ### Updated
 * Weapon quest rewards are no longer chosen automatically.
      * _If the player wants to swap from Single-Minded Fury to Titan's Grip as a Fury Warrior, that wouldn't be possible given the nature of the existing automation. Rather than redesign the system, I've decided to leave weapon decisions in the hands of the player. All other reward types will continue to be handled normally._
+* Gossip automation can now be paused by holding the SHIFT key.
 
 ## 28 Jan 2023
 ### Added
