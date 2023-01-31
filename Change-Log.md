@@ -3,6 +3,7 @@
 ## 30 Jan 2023
 ### Fixed
 * Upgrades for empty inventory slots should now be equipped.
+* HelpMePlay should no longer attempt to equip bags.
 
 ## 29 Jan 2023
 ### Added
