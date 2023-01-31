@@ -1,5 +1,9 @@
 # 2.0.10
 
+## 30 Jan 2023
+### Fixed
+* Upgrades for empty inventory slots should now be equipped.
+
 ## 29 Jan 2023
 ### Added
 * Added a new section to the options called `Sounds`.
