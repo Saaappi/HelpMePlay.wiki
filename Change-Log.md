@@ -2,7 +2,7 @@
 
 ## 1 Feb 2023
 ### Updated
-* Players can now save up to 3 Barber Shop loadouts.
+* Players can now save up to 3 Barber Shop loadouts per race/class/sex combo.
 
 ## 31 Jan 2023
 ### Added
