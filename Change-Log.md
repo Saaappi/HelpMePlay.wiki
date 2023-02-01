@@ -1,5 +1,9 @@
 # 2.0.11
 
+## 1 Feb 2023
+### Updated
+* Players can now save up to 3 Barber Shop loadouts.
+
 ## 31 Jan 2023
 ### Added
 * Added a new loadout system to the Barber Shop UI. Players can now save a loadout for the current race, class, and sex to apply later to any character of the same race, class, and sex!
