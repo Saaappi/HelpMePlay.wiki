@@ -7,6 +7,8 @@
 ### Updated
 * Junker can now scan the reagent bag.
 * Changed the build check for player talents to a patch check, so we're less likely to hit an error.
+### Fixed
+* Fixed an issue that prevented talents with multiple ranks from printing to the chat.
 
 ## 30 Jan 2023
 ### Added
