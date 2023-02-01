@@ -6,7 +6,7 @@
      * _This is currently limited to 1 loadout per race/class/sex._
 ### Updated
 * Junker can now scan the reagent bag.
-* Updated the build version for all talents to 47884.
+* Changed the build check for player talents to a patch check, so we're less likely to hit an error.
 
 ## 30 Jan 2023
 ### Added
