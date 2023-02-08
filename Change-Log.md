@@ -1,6 +1,8 @@
 # 2.0.12
 
 ## 7 Feb 2023
+### Added
+* Added a slider for the Soulbound Mode minimum item level.
 ### Removed
 * Deprecated the `Armor` and `Consumable` toggles for Junker.
 ### Fixed
