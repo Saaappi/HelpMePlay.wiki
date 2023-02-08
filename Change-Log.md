@@ -2,7 +2,7 @@
 
 ## 7 Feb 2023
 ### Fixed
-* The talent header and toggle are no longer hidden.
+* The talent header and toggle are no longer hidden. (closes [#66](https://github.com/Saaappi/HelpMePlay/issues/66))
 
 ## 3 Feb 2023
 ### Added
