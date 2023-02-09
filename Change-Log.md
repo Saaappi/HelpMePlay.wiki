@@ -1,5 +1,9 @@
 # 2.0.12
 
+## 8 Feb 2023
+### Fixed
+* The holiday queue button has returned!
+
 ## 7 Feb 2023
 ### Added
 * Added a slider for the Soulbound Mode minimum item level.
