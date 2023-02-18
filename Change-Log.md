@@ -1,1 +1,0 @@
-As of **2.0.13**, the changelog is available in-game.
