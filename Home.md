@@ -1,7 +1,6 @@
 The table below showcases the most recent (10) releases.
 | Version Number | Release Date |
 | -------------  | -------------|
-| 2.0.6          | 11/28/2022   |
 | 2.0.7          | 12/20/2022   |
 | 2.0.8          | 01/20/2023   |
 | 2.0.9          | 01/25/2023   |
@@ -11,6 +10,7 @@ The table below showcases the most recent (10) releases.
 | 2.0.12         | 02/09/2023   |
 | 2.0.13         | 02/18/2023   |
 | 2.0.14         | 02/20/2023   |
+| 2.0.15         | 03/02/2023   |
 
 The table below lists codename history.
 | Code Name     | Version Range |
